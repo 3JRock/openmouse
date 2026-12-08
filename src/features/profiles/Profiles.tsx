@@ -355,7 +355,7 @@ export function Profiles({
                         setShortcutError(`${event.key} cannot be stored by this mouse.`);
                         return;
                       }
-                      if (shortcutSteps.some((step) => step.key === 0) && shortcutTarget.mode !== "macro") {
+                      if (shortcutSteps.some((step) => step.key === 0)) {
                         setShortcutError("A modifier-only shortcut cannot be part of a sequence. Record again to replace it.");
                         return;
                       }
@@ -380,7 +380,7 @@ export function Profiles({
                         modifierUsedWithKey.current = false;
                         return;
                       }
-                      if (shortcutSteps.length && shortcutTarget.mode !== "macro") {
+                      if (shortcutSteps.length) {
                         setShortcutError("A modifier-only shortcut cannot be part of a sequence. Record again to replace it.");
                         return;
                       }
@@ -395,7 +395,7 @@ export function Profiles({
                       setShortcutError("");
                     }}
                   >
-                    <h3 id="shortcut-dialog-title">{t(locale, shortcutTarget.mode === "macro" ? "prof.macroTitle" : "prof.recordTitle",)}</h3>
+                    <h3 id="shortcut-dialog-title">{t(locale, "prof.recordTitle")}</h3>
                     <p>{t(locale, "prof.recordBody")}</p>
                     <button
                       type="button"
