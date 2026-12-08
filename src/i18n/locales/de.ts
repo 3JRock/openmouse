@@ -805,6 +805,7 @@ export const de: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "Tastaturkürzel",
   "prof.customPreserved": "Benutzerdefinierte Belegung (beibehalten)",
   "prof.keyboardOpt": "Tastaturkürzel…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "Lauter",
   "prof.volDown": "Leiser",
   "prof.mute": "Stumm",

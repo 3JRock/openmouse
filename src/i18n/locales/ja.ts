@@ -805,6 +805,7 @@ export const ja: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "キーボードショートカット",
   "prof.customPreserved": "カスタムマッピング（保持）",
   "prof.keyboardOpt": "キーボードショートカット…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "音量を上げる",
   "prof.volDown": "音量を下げる",
   "prof.mute": "ミュート",

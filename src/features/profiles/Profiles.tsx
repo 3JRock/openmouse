@@ -305,6 +305,7 @@ export function Profiles({
                             : null}
                           {LOGITECH_BUTTON_ACTIONS.map((action) => <option key={action} value={action}>{displayText(locale, action)}</option>)}
                           <option value="keyboard">{t(locale, "prof.keyboardOpt")}</option>
+                          <option value="macro">{t(locale, "prof.macroOpt")}</option>
                           <option value="consumer:233">{t(locale, "prof.volUp")}</option>
                           <option value="consumer:234">{t(locale, "prof.volDown")}</option>
                           <option value="consumer:226">{t(locale, "prof.mute")}</option>

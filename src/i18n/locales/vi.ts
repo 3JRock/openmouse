@@ -755,6 +755,7 @@ export const vi: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "Phím tắt",
   "prof.customPreserved": "Gán tùy chỉnh (được giữ nguyên)",
   "prof.keyboardOpt": "Phím tắt…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "Tăng âm lượng",
   "prof.volDown": "Giảm âm lượng",
   "prof.mute": "Tắt tiếng",

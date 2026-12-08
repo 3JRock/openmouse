@@ -805,6 +805,7 @@ export const fr: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "Raccourci clavier",
   "prof.customPreserved": "Mappage personnalisé (conservé)",
   "prof.keyboardOpt": "Raccourci clavier…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "Volume plus",
   "prof.volDown": "Volume moins",
   "prof.mute": "Muet",

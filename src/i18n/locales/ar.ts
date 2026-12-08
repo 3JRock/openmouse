@@ -804,6 +804,7 @@ export const ar: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "اختصار لوحة المفاتيح",
   "prof.customPreserved": "ربط مخصّص (محفوظ)",
   "prof.keyboardOpt": "اختصار لوحة المفاتيح…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "رفع الصوت",
   "prof.volDown": "خفض الصوت",
   "prof.mute": "كتم",

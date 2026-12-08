@@ -793,6 +793,7 @@ export const tr: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "Klavye kısayolu",
   "prof.customPreserved": "Özel eşleme (korundu)",
   "prof.keyboardOpt": "Klavye kısayolu…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "Sesi artır",
   "prof.volDown": "Sesi azalt",
   "prof.mute": "Sesi kapat",

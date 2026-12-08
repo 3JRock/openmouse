@@ -805,6 +805,7 @@ export const zh: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "键盘快捷键",
   "prof.customPreserved": "自定义映射（已保留）",
   "prof.keyboardOpt": "键盘快捷键…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "音量增大",
   "prof.volDown": "音量减小",
   "prof.mute": "静音",

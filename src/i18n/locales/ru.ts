@@ -804,6 +804,7 @@ export const ru: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "Сочетание клавиш",
   "prof.customPreserved": "Своё назначение (сохранено)",
   "prof.keyboardOpt": "Сочетание клавиш…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "Громкость +",
   "prof.volDown": "Громкость −",
   "prof.mute": "Без звука",

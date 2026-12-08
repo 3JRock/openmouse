@@ -805,6 +805,7 @@ export const pt: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "Atalho de teclado",
   "prof.customPreserved": "Mapeamento personalizado (preservado)",
   "prof.keyboardOpt": "Atalho de teclado…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "Aumentar volume",
   "prof.volDown": "Diminuir volume",
   "prof.mute": "Mudo",

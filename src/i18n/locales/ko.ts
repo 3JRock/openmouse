@@ -805,6 +805,7 @@ export const ko: Record<I18nKey, string> = {
   "prof.keyboardShortcut": "키보드 단축키",
   "prof.customPreserved": "사용자 지정 매핑(유지됨)",
   "prof.keyboardOpt": "키보드 단축키…",
+  "prof.macroOpt": "Macro / Key sequence",
   "prof.volUp": "볼륨 올리기",
   "prof.volDown": "볼륨 내리기",
   "prof.mute": "음소거",
