@@ -16,7 +16,7 @@ export function Profiles({
   onShareProfile: () => void;
 }): ReactNode {
   const [assignmentLayer, setAssignmentLayer] = useState<"primary" | "g-shift">("primary");
-  const [shortcutTarget, setShortcutTarget] = useState<{ layer: "primary" | "g-shift"; button: number } | null>(null);
+  const [shortcutTarget, setShortcutTarget] = useState<{ layer: "primary" | "g-shift"; button: number; mode: "keyboard" | "macro"; } | null>(null);
   const [shortcutSteps, setShortcutSteps] = useState<Array<{ key: number; modifiers: number; label: string; delayMs: number }>>([]);
   const [shortcutRecording, setShortcutRecording] = useState(false);
   const [shortcutError, setShortcutError] = useState("");
@@ -286,14 +286,14 @@ export function Profiles({
                             : assignment.action === "Custom" ? `Unknown mapping: ${assignment.raw.map((byte) => byte.toString(16).padStart(2, "0")).join(" ")}` : undefined}
                           onChange={(event) => {
                             const value = event.currentTarget.value;
-                            if (value === "keyboard") {
+                            if (value === "keyboard" || value === "macro") {
                               setShortcutSteps([]);
                               setShortcutRecording(false);
                               setShortcutError("");
                               heldModifiers.current.clear();
                               modifierChord.current = 0;
                               modifierUsedWithKey.current = false;
-                              setShortcutTarget({ layer: assignmentLayer, button: assignment.button });
+                              setShortcutTarget({ layer: assignmentLayer, button: assignment.button, mode: value });
                               return;
                             }
                             if (value.startsWith("consumer:")) control.applyLogitechConsumerAssignment(assignmentLayer, assignment.button, Number(value.slice(9)));
@@ -342,7 +342,7 @@ export function Profiles({
                         setShortcutError("");
                         return;
                       }
-                      if (event.repeat) return;
+                      if (event.repeat && shortcutTarget.mode !== "macro") return;
                       if (["Control", "Shift", "Alt", "Meta"].includes(event.key)) {
                         heldModifiers.current.add(event.code);
                         modifierChord.current |= (event.ctrlKey ? 0x01 : 0) | (event.shiftKey ? 0x02 : 0)
@@ -355,7 +355,7 @@ export function Profiles({
                         setShortcutError(`${event.key} cannot be stored by this mouse.`);
                         return;
                       }
-                      if (shortcutSteps.some((step) => step.key === 0)) {
+                      if (shortcutSteps.some((step) => step.key === 0) && shortcutTarget.mode !== "macro") {
                         setShortcutError("A modifier-only shortcut cannot be part of a sequence. Record again to replace it.");
                         return;
                       }
@@ -380,7 +380,7 @@ export function Profiles({
                         modifierUsedWithKey.current = false;
                         return;
                       }
-                      if (shortcutSteps.length) {
+                      if (shortcutSteps.length && shortcutTarget.mode !== "macro") {
                         setShortcutError("A modifier-only shortcut cannot be part of a sequence. Record again to replace it.");
                         return;
                       }
@@ -395,7 +395,7 @@ export function Profiles({
                       setShortcutError("");
                     }}
                   >
-                    <h3 id="shortcut-dialog-title">{t(locale, "prof.recordTitle")}</h3>
+                    <h3 id="shortcut-dialog-title">{t(locale, shortcutTarget.mode === "macro" ? "prof.macroTitle" : "prof.recordTitle",)}</h3>
                     <p>{t(locale, "prof.recordBody")}</p>
                     <button
                       type="button"

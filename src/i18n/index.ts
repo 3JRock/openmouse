@@ -862,7 +862,7 @@ const en = {
   "prof.keyboardShortcut": "Keyboard shortcut",
   "prof.customPreserved": "Custom mapping (preserved)",
   "prof.keyboardOpt": "Keyboard shortcut…",
-  "prof.macroOpt": "Macro / Key sequence",
+  "prof.macroOpt": "Macro / Key sequence...",
   "prof.volUp": "Volume up",
   "prof.volDown": "Volume down",
   "prof.mute": "Mute",
